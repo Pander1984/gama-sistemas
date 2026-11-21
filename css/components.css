@@ -1,0 +1,22 @@
+/* Componentes reutilizables */
+.button { display: inline-flex; align-items: center; justify-content: center; gap: 15px; min-height: 54px; padding: 0 23px; border: 1px solid transparent; border-radius: 999px; font-size: .88rem; font-weight: 800; transition: transform .2s ease, box-shadow .2s ease, background .2s ease; }
+.button:hover { transform: translateY(-2px); }
+.button-primary { color: #fff; background: linear-gradient(105deg, #8e27d6, #6424bd); box-shadow: 0 10px 28px rgba(126,35,220,.28); }
+.button-primary:hover { box-shadow: 0 13px 34px rgba(155,65,238,.42); }
+.whatsapp-cta { min-height: 58px; box-shadow: 0 12px 32px rgba(126,35,220,.38); }
+.button-whatsapp-contact { color: #fff; border-color: #25d366; background: linear-gradient(105deg, #168849, #0f773f); box-shadow: 0 6px 18px rgba(18,140,74,.22); }
+.button-whatsapp-contact:hover { color: #fff; border-color: #48e07d; background: linear-gradient(105deg, #11763f, #0b6635); box-shadow: 0 7px 19px rgba(18,140,74,.25); }
+.whatsapp-cta svg { flex: 0 0 21px; width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.whatsapp-cta:focus-visible { outline-color: #fff; }
+.button-outline { color: #ead8ff; border-color: rgba(186,119,255,.55); background: rgba(124,43,185,.08); }
+.button-outline:hover { background: rgba(124,43,185,.2); }
+.button-small { min-height: 42px; padding: 0 17px; font-size: .78rem; }
+.button-whatsapp-header { gap: 8px; color: #fff; border-color: #25d366; background: #128c4a; box-shadow: 0 3px 10px rgba(18,140,74,.18); }
+.button-whatsapp-header:hover { color: #fff; border-color: #48e07d; background: #0e773e; box-shadow: 0 4px 12px rgba(18,140,74,.22); }
+.button-whatsapp-header svg { flex: 0 0 16px; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle { display: grid; place-items: center; flex: 0 0 42px; width: 42px; height: 42px; padding: 0; border: 1px solid rgba(186,119,255,.38); border-radius: 50%; color: #d9b6ff; background: rgba(124,43,185,.08); cursor: pointer; transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease; }
+.theme-toggle:hover { color: #fff; border-color: rgba(186,119,255,.72); background: rgba(124,43,185,.2); transform: translateY(-1px); }
+.theme-icon { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.theme-toggle-label { display: none; }
+.theme-icon--moon, [data-theme="light"] .theme-icon--sun { display: none; }
+[data-theme="light"] .theme-icon--moon { display: block; }
